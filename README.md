@@ -1,16 +1,14 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm ChatVIP
 
-<!--
-**ChatVIP/ChatVIP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Interested in ChatVIP, automation and developer experience.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-profile-trophy.vercel.app/?username=ChatVIP&theme=nord_dark&no-frame=true&row=1&column=4" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=ChatVIP&show_icons=true&hide_title=true&theme=nord_dark" height="150" />
+
+![Profile views](https://komarev.com/ghpvc/?username=ChatVIP&color=CC342D)
